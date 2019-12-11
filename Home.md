@@ -32,3 +32,9 @@ require "coda_docs"
 # New Coda Docs Client
 client = CodaDocs::Client.new(my_secret_key)
 ```
+
+Except otherwise stated, all parameters to entity methods are `String` type. E.g
+
+```
+client.rows.all(doc_id: 'doc_id', table_id: 'table_id')
+```
