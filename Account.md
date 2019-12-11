@@ -1,5 +1,3 @@
-## Account
-
 #### Get user info
 
 ```
