@@ -32,5 +32,3 @@ require "coda_docs"
 # New Coda Docs Client
 client = CodaDocs::Client.new(my_secret_key)
 ```
-
-Click [here](https://github.com/cmunozgar/coda_docs/wiki) for more usage info.
