@@ -1,4 +1,4 @@
-#### Get user info
+Get user info
 
 ```
 client.account.whoami
